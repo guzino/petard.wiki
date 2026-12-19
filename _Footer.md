@@ -1,0 +1,1 @@
+[Report an issue](https://github.com/guzino/petard/issues/new/choose) · [Security policy](https://github.com/guzino/petard/blob/main/SECURITY.md) · [Apache-2.0](https://github.com/guzino/petard/blob/main/LICENSE)
